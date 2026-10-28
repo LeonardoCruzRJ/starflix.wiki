@@ -56,7 +56,6 @@
 - [Development](EN-Development)
 - [Contributing](EN-Contributing)
 - [Changelog](EN-Changelog)
-- [Roadmap](EN-Roadmap)
 
 ---
 
@@ -116,8 +115,3 @@
 - [Desenvolvimento](Desenvolvimento)
 - [Contribuindo](Contribuindo)
 - [Changelog](Changelog)
-- [Roteiro](Roteiro)
-
-
-
-
