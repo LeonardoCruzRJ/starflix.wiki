@@ -74,7 +74,7 @@ Esta wiki segue o código: todo valor (porta, variável, caminho, padrão) deve 
 ## Licença
 
 > [!IMPORTANT]
-> O repositório não tem arquivo `LICENSE` na V697. Sem uma licença declarada, o código permanece com todos os direitos reservados ao autor. Em caso de dúvida sobre uso ou redistribuição, pergunte ao mantenedor numa *issue*. As fontes Open Sans e Space Grotesk em `web/static/fonts/` trazem as próprias licenças.
+> O repositório é distribuído sob a licença **MIT** (arquivo `LICENSE` na raiz). Ao enviar uma contribuição, você concorda que ela siga a mesma licença. As fontes Open Sans e Space Grotesk em `web/static/fonts/` trazem as próprias licenças.
 
 ## Verificação
 
