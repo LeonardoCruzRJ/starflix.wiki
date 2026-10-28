@@ -74,7 +74,7 @@ This wiki follows the code: every value (port, variable, path, default) must com
 ## License
 
 > [!IMPORTANT]
-> The repository has no `LICENSE` file in V697. Without a declared license, the code remains with all rights reserved to the author. If in doubt about use or redistribution, ask the maintainer in an *issue*. The Open Sans and Space Grotesk fonts in `web/static/fonts/` carry their own licenses.
+> The repository is distributed under the **MIT** license (`LICENSE` file at the root). By submitting a contribution, you agree that it follows the same license. The Open Sans and Space Grotesk fonts in `web/static/fonts/` carry their own licenses.
 
 ## Verification
 
