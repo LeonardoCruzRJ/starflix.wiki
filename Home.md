@@ -1,4 +1,4 @@
-Portuguese version: [Home](PT-Home)
+English version: [Home](Home)
 
 <div align="center">
 
